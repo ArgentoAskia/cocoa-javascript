@@ -1,0 +1,14 @@
+{
+  "name": "cocoa-javascript",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Hello World\" && exit 1",
+    "node_version": "node -v"
+  },
+  "keywords": [],
+  "type": "module",
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
